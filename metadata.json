@@ -1,0 +1,6 @@
+{
+  "name": "Study Master",
+  "description": "Your Complete Student Companion — offline-first student productivity, habits, routines, math tools, workspace, educational games, and parent dashboard across four tailored student zones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
